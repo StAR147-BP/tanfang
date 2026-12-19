@@ -1,0 +1,37 @@
+{
+  "id": "majiayao",
+  "version": 1,
+  "title": "半山彩陶壶",
+  "museum": {
+    "name": "大都会艺术博物馆",
+    "object": "Jar (Hu)",
+    "accession": "1992.165.9",
+    "culture": "马家窑文化 · 半山类型",
+    "date": "约公元前 2650–2350 年",
+    "heightCm": 34,
+    "url": "https://www.metmuseum.org/art/collection/search/44723",
+    "api": "https://collectionapi.metmuseum.org/public/collection/v1/objects/44723",
+    "credit": "Charlotte C. and John C. Weber Collection, Gift of Charlotte C. and John C. Weber, 1992",
+    "photoRights": "Public Domain",
+    "photos": ["DP257874", "DP257882", "DP257883", "DP257884"]
+  },
+  "cultureSource": {
+    "title": "西北大学博物馆《黄河流域史前彩陶展》",
+    "url": "https://bwg.nwu.edu.cn/zl1/lsz1/_nhcqtqwm_ctz.htm"
+  },
+  "siteSource": {
+    "title": "临夏州文旅局 · 半山遗址与调查采集的陶片",
+    "url": "https://wglj.linxia.gov.cn/wlj/xwdt/zdgz/WWBH/art/2023/art_4c15b04541ec41c89ebd3a2ad0f2df94.html"
+  },
+  "provenance": "器物年代、尺寸和四张照片来自馆藏档案。八块断片、断面厚度、网格位置和埋深均为本课教学设计。",
+  "pieces": [
+    {"id":"BS01","name":"平底片","grid":"B2","depth":24,"lesson":"这块素面陶片保留了壶站立时接触地面的部分。翻到下方，找到平坦的器底，再往上看。器壁从底边向外张开，这个转折能帮你确定整壶的上下。"},
+    {"id":"BS02","name":"右耳腹片","grid":"C3","depth":21,"lesson":"小环耳伸出器腹。正对环耳看，它容易和器壁重叠。转到侧面，耳孔和两端连着壶身的位置就清楚了。再看旁边的彩带从哪里伸向断口。"},
+    {"id":"BS03","name":"黑彩腹片","grid":"A2","depth":27,"lesson":"这片出自壶身鼓起的腹部，只留下了旋纹的一段。沿一组弧线数到断口，记住有几条、相隔多宽。邻片上若也有弧线，可以从最外侧那条开始逐一对照。"},
+    {"id":"BS04","name":"左耳腹片","grid":"B4","depth":19,"lesson":"两只环耳在整壶上隔腹相对，单看耳形容易认混。把环耳朝外，再看它两侧各剩下多少器壁，哪一边的彩线向上弯。这些差别能帮你分清两块带耳的腹片。"},
+    {"id":"BS05","name":"旋纹腹片","grid":"C1","depth":25,"lesson":"壶腹上的彩线成束绕过一个中心，形成旋纹。沿着旋纹从紧密处向外走，看线距如何变宽。接上邻片时，同一束线的宽度与走势应当延续。"},
+    {"id":"BS06","name":"三角纹颈片","grid":"A3","depth":18,"lesson":"颈是壶口下方收窄的一段。这里的黑彩三角纹上方保留了略向外翻的口沿。让唇缘朝上，就能把这段三角纹和壶腹上的旋纹分开，找出朝向器肩的断口。"},
+    {"id":"BS07","name":"肩颈片","grid":"C4","depth":23,"lesson":"器壁在这里从窄颈向宽肩展开。转到素面的内侧也能看到这道转折，所以即使少了一段彩绘，弯曲的器壁仍能提示部位。翻回外侧，再用肩部的细圈带核对。"},
+    {"id":"BS08","name":"口沿肩片","grid":"B1","depth":20,"lesson":"上方圆滑的一道边是制壶时做出的口沿，粗糙的破面露出了陶胎。试拼时让两段口沿连成壶口的圆弧，再看下方的破面能否合拢、颈部的纹带能否接续。"}
+  ]
+}
