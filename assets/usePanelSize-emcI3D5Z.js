@@ -1,0 +1,1 @@
+import{s as e}from"./index-51Aaf-3Q.js";var t=e();function n(e){let[n,r]=(0,t.useState)({w:1,h:1});return(0,t.useLayoutEffect)(()=>{let t=e.current,n=()=>{let e=t.clientWidth,n=t.clientHeight;e&&n&&r(t=>t.w===e&&t.h===n?t:{w:e,h:n})};n();let i=new ResizeObserver(n);return i.observe(t),()=>i.disconnect()},[e]),n}export{n as t};
